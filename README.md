@@ -4,6 +4,9 @@ Fuzzing de répertoires/fichiers et de paramètres sur un site web, avec calibra
 
 > **Pour les tests de pénétration autorisés, les CTF et la recherche en sécurité uniquement.**
 
+![Demo: local test page, fictitious content](docs/demo.gif)
+
+
 ## Prérequis
 ```
 pip install requests
