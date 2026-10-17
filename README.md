@@ -1,6 +1,7 @@
 # WebFuzz Pro — Full-Auto Website Security Fuzzing Tool
 
 Fuzzing de répertoires/fichiers et de paramètres sur un site web, avec calibrage de base, filtres sur les réponses et mode automatique complet.
+*Fuzzes directories/files and parameters on a website, with baseline calibration and a full-auto mode.*
 
 > **Pour les tests de pénétration autorisés, les CTF et la recherche en sécurité uniquement.**
 
